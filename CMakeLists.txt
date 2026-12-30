@@ -8,10 +8,10 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 include(CTest)
 
-# 依赖本地 save_parser（默认 ../save_parser，可用 -DMCVC_SAVEPARSER_DIR=... 覆盖）。
+# 依赖 save_parser 子模块（默认 ./save_parser，可用 -DMCVC_SAVEPARSER_DIR=... 覆盖）。
 include(FetchContent)
 if(NOT DEFINED MCVC_SAVEPARSER_DIR)
-    set(MCVC_SAVEPARSER_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../save_parser)
+    set(MCVC_SAVEPARSER_DIR ${CMAKE_CURRENT_SOURCE_DIR}/save_parser)
 endif()
 FetchContent_Declare(save_parser SOURCE_DIR ${MCVC_SAVEPARSER_DIR})
 FetchContent_MakeAvailable(save_parser)

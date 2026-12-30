@@ -1,0 +1,6 @@
+[submodule "save_parser"]
+	path = save_parser
+	url = https://github.com/LanQiDongLai/save_parser.git
+[submodule "map_viewer"]
+	path = map_viewer
+	url = https://github.com/LanQiDongLai/map_viewer.git
